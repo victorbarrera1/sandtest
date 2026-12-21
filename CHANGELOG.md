@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-21
+
+### Fixed
+
+- The test for the `home` condition now passes on macOS, where git makes up an email address from the computer's name when none is configured.
+
 ## [0.1.0] - 2026-12-21
 
 ### Added
