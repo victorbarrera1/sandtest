@@ -1,0 +1,14 @@
+name: Feature request
+description: A new condition, a new test runner, or a better report.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What fails in your sandbox that sandtest doesn't catch?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like sandtest to do
