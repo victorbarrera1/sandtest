@@ -28,7 +28,8 @@ def test_git_commit(tmp_path):
     subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
     (tmp_path / "a").write_text("a")
     subprocess.run(["git", "add", "a"], cwd=tmp_path, check=True)
-    out = subprocess.run(["git", "-c", "user.useConfigOnly=true", "commit", "-qm", "x"], cwd=tmp_path, capture_output=True, text=True)
+    commit = ["git", "-c", "user.useConfigOnly=true", "commit", "-qm", "x"]
+    out = subprocess.run(commit, cwd=tmp_path, capture_output=True, text=True)
     assert out.returncode == 0, out.stderr
 
 def test_localhost_server():
